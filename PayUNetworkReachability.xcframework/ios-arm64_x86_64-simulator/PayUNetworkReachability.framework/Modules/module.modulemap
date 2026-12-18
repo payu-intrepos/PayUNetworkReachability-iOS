@@ -7,5 +7,4 @@ framework module PayUNetworkReachability {
 
 module PayUNetworkReachability.Swift {
   header "PayUNetworkReachability-Swift.h"
-  requires objc
 }
