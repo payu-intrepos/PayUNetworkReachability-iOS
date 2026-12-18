@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/PayUNetworkReachability-Swift.h</key>
 		<data>
-		se7LUek/R6lR0E2byyaF/BpzPCM=
+		NkNUDYcMrMIh+RSGMCFsvucmSNc=
 		</data>
 		<key>Headers/PayUNetworkReachability.h</key>
 		<data>
@@ -18,51 +18,51 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		CvUsyrm4oMzVxB6Vc9eaw4laThw=
+		nxMnwS2z7380lb63CTrYaOF5zHE=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		I0Ysdp8SOw2WvSU6R9Y3budjuMg=
+		fe5ZhYl5zH2nN9tL0d8tIWMCfbQ=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		lhAY8UCr2RhrSlmloBs1axPd6bE=
+		fd20CNeDsNt93C6XhBv9P69bDM4=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		onBkTU4C26KhRDF4rhZdzpHD5cE=
+		uJhhcTEvC/hv6Q040CwD4Jp+LOY=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		lhAY8UCr2RhrSlmloBs1axPd6bE=
+		fd20CNeDsNt93C6XhBv9P69bDM4=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		sRDeSeHgHhV4F1PWxL3E5Iu9sa8=
+		UEIL9NJPI0p1KvFVYzoSVuQnSEU=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		I0Ysdp8SOw2WvSU6R9Y3budjuMg=
+		fe5ZhYl5zH2nN9tL0d8tIWMCfbQ=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		M2Va7ypAvLsZ6W4dkMUCkmJPrOw=
+		MFId9pMp0hGrTCRu0mvQWFI09zM=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		4qOzuA99PCYYUW7RX4maNXZT8WE=
+		qJLgj3Ci7aE898PhHCYllvBywLU=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		M2Va7ypAvLsZ6W4dkMUCkmJPrOw=
+		MFId9pMp0hGrTCRu0mvQWFI09zM=
 		</data>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		i52q3X26P7kHkEoakrtuze2x2Us=
+		J38AZ8/YqCunTjfwutR6HBQWF1E=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		0zwukkiqfC0eiHP9Zy8LhbzTTS4=
+		/vDCJE89dnw5yXha08OT7PVZhzs=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8GKcL7OZaGYzrISg8s+zunZYv7wXhtM4QurV6XUba/g=
+			59liMir/5pgVL+V0OeZU4z9AaBYBrayo7KBH8y+Xe2s=
 			</data>
 		</dict>
 		<key>Headers/PayUNetworkReachability.h</key>
@@ -96,77 +96,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+vd2ZF/F4sVkTkT8OEtO1uAuzUQsTVgWIj+QpeWYDZw=
+			r9xN71H2Cp06cUqbbXbdPrVWny131npEKXl074tmNBs=
 			</data>
 		</dict>
 		<key>Modules/PayUNetworkReachability.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pZvK8LFSCWOqA3l9YpClT8szFxi+oXPVl7aly2iDsiI=
+			kIQfqlc0KqBKBUdL1hoxeGJdyGH/Jd3bcIq4fwd16+Q=
 			</data>
 		</dict>
 		<key>Modules/PayUNetworkReachability.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4upMGZV6lmYMLgt54jc/VKb5DDUT6TwN2bvK3xX9N5o=
+			+C1GaiKuhGqG31yWDat89fMpMOZvjiYokqW8iDYdWzs=
 			</data>
 		</dict>
 		<key>Modules/PayUNetworkReachability.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pZvK8LFSCWOqA3l9YpClT8szFxi+oXPVl7aly2iDsiI=
+			kIQfqlc0KqBKBUdL1hoxeGJdyGH/Jd3bcIq4fwd16+Q=
 			</data>
 		</dict>
 		<key>Modules/PayUNetworkReachability.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sYg95FG2YBFtDsG4MxTuIC/l9/H780eZYIHpGLGto14=
+			m/Be5nNhtHntpAVObKkTLa6Ri8QJliv5vh8dcUgocDw=
 			</data>
 		</dict>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+vd2ZF/F4sVkTkT8OEtO1uAuzUQsTVgWIj+QpeWYDZw=
+			r9xN71H2Cp06cUqbbXbdPrVWny131npEKXl074tmNBs=
 			</data>
 		</dict>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/+vK01bQRI6nxHN0tdwS8Rej0UHkGtPcUzdBZs719ac=
+			MXSEAI2kKPvbIy6Ll9+55/1M8lnx9M/1CGyW1C/OKoU=
 			</data>
 		</dict>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lHMwwvUCPaSJYIphIR2YNBefJZsa8FXCc6nKUbdyuF0=
+			6CEX7gRKWb+xqSiA8coxwTV8a8FQe0OlTmLH65fl1Vo=
 			</data>
 		</dict>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/+vK01bQRI6nxHN0tdwS8Rej0UHkGtPcUzdBZs719ac=
+			MXSEAI2kKPvbIy6Ll9+55/1M8lnx9M/1CGyW1C/OKoU=
 			</data>
 		</dict>
 		<key>Modules/PayUNetworkReachability.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			A2urgLeEIwVbYZVWemGKi0HraBLFrD/9eggFfr8ZmDw=
+			D2OMxyr5476Wxl4+mVZ5Xev7Ya61V37aiGoirIYTcy4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			S6a82Gr3rW2Q3MsdFT7sKDdeSDAJIwuw8VCo00nLp8U=
+			uMZHrRZc9nRbweL/3KY/8fyswv70K/OLkNL/esmDVyw=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
